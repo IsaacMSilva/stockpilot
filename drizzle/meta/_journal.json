@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797423862523,
+      "tag": "0000_nostalgic_tag",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797423865523,
+      "tag": "0001_livro_razao_imutavel",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797425233337,
+      "tag": "0002_busca_sem_acento",
+      "breakpoints": true
+    }
+  ]
+}

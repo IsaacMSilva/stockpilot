@@ -1,0 +1,28 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Auditoria de dependências
+        run: npm audit --audit-level=high
+      - name: Tipos (svelte-check)
+        run: npm run check
+      - name: Testes
+        run: npm test
+      - name: Build
+        run: npm run build

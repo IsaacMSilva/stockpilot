@@ -1,0 +1,16 @@
+# Abre pull requests semanais com atualizações de dependências e de actions.
+# Atualizações de segurança chegam assim que um alerta é publicado.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      dependencias:
+        update-types: [minor, patch]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

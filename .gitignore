@@ -1,0 +1,14 @@
+node_modules/
+.svelte-kit/
+build/
+.vercel/
+coverage/
+data/
+*.tsbuildinfo
+# Segredos: .env, .env.local etc. Só o exemplo vai para o Git.
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
