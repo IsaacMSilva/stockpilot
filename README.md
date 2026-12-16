@@ -4,6 +4,8 @@ Sistema de gerenciamento de estoque e vendas para lojas pequenas: caixa com leit
 
 Projeto de portfólio de **Isaac Mangelli Silva**.
 
+**Ver online:** https://stockpilot-xi-plum.vercel.app (cadastre a sua loja; ela começa vazia)
+
 > **Aviso:** os pagamentos são **apenas registrados** (a forma de pagamento é anotada na venda). O stockpilot não cobra ninguém, e o comprovante **não é documento fiscal**.
 
 ![Caixa com o cupom ao vivo](docs/caixa.jpg)
